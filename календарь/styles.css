@@ -1,0 +1,61 @@
+#parent {
+	text-align: center;
+}
+#calendar {
+	display: inline-block;
+}
+#calendar td, #calendar th {
+	padding: 10px;
+	border: 1px solid rgb(255, 0, 149);
+	text-align: center;
+}
+
+#calendar .nav, #calendar .info {
+	text-align: center;
+}
+#calendar a {
+    color: rgb(255, 0, 149);
+	font-size: 25px;
+	text-decoration: none;
+}
+#calendar a:hover {
+	color: rgb(255, 0, 149);
+}
+
+#calendar .active {
+	color: rgb(255, 0, 149);
+}
+
+#calendar td, #calendar th {
+    padding: 10px;
+    border: 1px solid rgb(255, 0, 149);
+    text-align: center;
+    min-width: 40px;
+}
+
+#calendar td.empty {
+    background-color: #f9f9f9;
+    color: #ccc;
+}
+
+#calendar .info {
+    font-size: 1.4em;
+    font-weight: bold;
+    margin: 10px 0;
+    color: rgb(255, 0, 149);
+}
+
+#calendar .nav {
+    margin: 10px 0;
+    font-size: 1.6em;
+}
+
+#calendar a {
+    padding: 0 15px;
+    color: rgb(255, 0, 149);
+    text-decoration: none;
+}
+
+#calendar a:hover {
+    color: #c00;
+}
